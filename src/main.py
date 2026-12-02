@@ -100,11 +100,11 @@ def ana_menu():
    # Programın ana kontrol döngüsüdür. Kullanici cikiş yapana kadar menüyü gösterir.
     
     # Başlangıçta tüm donanımlar kapalıdır (İkilik: 00000000)
-    ozeliik_durumu = 0
+    ozellik_durumu = 0
 
     print("Sanal Donanim Durum Paneli Baslatildi.")
     # İlk açılışta başlangıç durumunu ekranda gösterelim
-    ozelligi_goster(ozeliik_durumu)
+    ozelligi_goster(ozellik_durumu)
 
     while True:
         print("--- KONTROL MENUSU ---")
@@ -117,25 +117,25 @@ def ana_menu():
         secim = input("Seciminiz (0-4): ").strip()
 
         if secim == "1":
-            ozelligi_goster(ozeliik_durumu)
+            ozelligi_goster(ozellik_durumu)
 
         elif secim == "2":
             bit_no = bit_indeksi_al()
-            ozeliik_durumu = ozellik_ac(ozeliik_durumu, bit_no)
+            ozellik_durumu = ozellik_ac(ozellik_durumu, bit_no)
             print(f"\n>> {CIHAZ_OZELLIGI[bit_no]} (Bit {bit_no}) ACILDI.")
-            ozelligi_goster(ozeliik_durumu)
+            ozelligi_goster(ozellik_durumu)
 
         elif secim == "3":
             bit_no = bit_indeksi_al()
-            ozeliik_durumu = ozellik_kapat(ozeliik_durumu, bit_no)
+            ozellik_durumu = ozellik_kapat(ozellik_durumu, bit_no)
             print(f"\n>> {CIHAZ_OZELLIGI[bit_no]} (Bit {bit_no}) KAPATILDI.")
-            ozelligi_goster(ozeliik_durumu)
+            ozelligi_goster(ozellik_durumu)
 
         elif secim == "4":
             bit_no = bit_indeksi_al()
-            ozeliik_durumu = ozellik_tersine_cevir(ozeliik_durumu, bit_no)
+            ozellik_durumu = ozellik_tersine_cevir(ozellik_durumu, bit_no)
             print(f"\n>> {CIHAZ_OZELLIGI[bit_no]} (Bit {bit_no}) DURUMU TERSINE CEVRILDI.")
-            ozelligi_goster(ozeliik_durumu)
+            ozelligi_goster(ozellik_durumu)
 
         elif secim == "0":
             print("Panel kapatiliyor. Iyi calismalar!")
